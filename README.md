@@ -13,7 +13,7 @@ Text, .txt and .docx input; highlighted changes; accept/reject; explanations; pr
 
 ## Dataset
 english_grammar_text_correction_6000.csv
-- Source and license: WRITE THE REAL SOURCE HERE
+- Source and license: Original source unknown; license not verified.
 - Limitations: mostly synthetic and subject-verb agreement; few spelling and tense examples.
 
 ## Run
