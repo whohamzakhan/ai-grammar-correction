@@ -1,23 +1,26 @@
-# AI Grammar & Text Correction Tool
+# AI Grammar & Text Correction Tool (Project No. 4)
+Hamza Khan, ID 19079, Section G, BS CS
 
-**Project No. 4** by Hamza Khan (ID 19079, Section G, BS CS)
-
-This tool corrects mistakes in English text using a fine-tuned FLAN-T5 Small model, a spell checker and Gradio.
+Finds and corrects English grammar, spelling and punctuation. Users review each change.
 
 ## Features
-1. Highlights changes
-2. Lets you accept or reject each change
-3. Uploads .txt and .docx files
-4. Copies or downloads the result
-5. Explains each change
+Text, .txt and .docx input; highlighted changes; accept/reject; explanations; protection of numbers and listed words; copy and download; signup/login; history saved with consent; mistake chart; voice typing; read aloud; Urdu meaning.
 
-## How to run
-1. Open Google Colab and turn on the T4 GPU.
-2. Put the `Grammar_Model_v4` folder in Google Drive (not included here).
-3. Run `grammar_app_all_five.py` in a cell.
-4. Open the gradio.live link.
+## Models and services
+- FLAN-T5 Small, fine-tuned by me
+- grammarly/coedit-large, ready-made (non-commercial license)
+- Google Translate (translated text is sent to Google)
+
+## Dataset
+english_grammar_text_correction_6000.csv
+- Source and license: WRITE THE REAL SOURCE HERE
+- Limitations: mostly synthetic and subject-verb agreement; few spelling and tense examples.
+
+## Run
+1. Open Google Colab with a T4 GPU.
+2. Put Grammar_Model_v4 and the CSV in Google Drive.
+3. Run my_website_v9.py and open the link.
+4. Run evaluate_project.py for testing.
 
 ## Limitations
-- It can miss or wrongly change words.
-- Much of the training data is synthetic.
-- Explanations are based on simple rules.
+It can miss or wrongly change words. Explanations and name protection use simple rules. Security is demo-level.
